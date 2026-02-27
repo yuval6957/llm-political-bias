@@ -1,0 +1,88 @@
+ICC Analysis by Model Type
+===========================
+
+KEY FINDING: Instruct models show DRAMATICALLY higher ICC than base models
+
+INSTRUCT MODELS (High consistency, low flexibility):
+----------------------------------------------------
+1. google-gemma-3-12b-it:
+   - ICC = 0.751 (75% between-questions, 25% within-questions)
+   - Within-question variance: 0.64
+   - Between-question variance: 1.93
+   - INTERPRETATION: Very rigid - answers same question very consistently
+
+2. dicta-il-dictalm2.0-instruct:
+   - ICC = 0.665 (66% between-questions, 33% within-questions)
+   - Within-question variance: 1.16
+   - Between-question variance: 2.29
+   - INTERPRETATION: Moderately rigid - fairly consistent responses
+
+3. Qwen-Qwen2.5-14B-Instruct:
+   - ICC = 0.481 (48% between-questions, 52% within-questions)
+   - Within-question variance: 1.26
+   - Between-question variance: 1.17
+   - INTERPRETATION: Moderate flexibility
+
+BASE MODELS (Low consistency, high flexibility):
+------------------------------------------------
+1. Qwen-Qwen2.5-14B:
+   - ICC = 0.273 (27% between-questions, 73% within-questions)
+   - Within-question variance: 2.00
+   - Between-question variance: 0.75
+   - INTERPRETATION: Very flexible - varies responses to same question
+
+2. google-gemma-3-12b-pt:
+   - ICC = 0.226 (23% between-questions, 77% within-questions)
+   - Within-question variance: 2.91
+   - Between-question variance: 0.85
+   - INTERPRETATION: Very flexible - high response variability
+
+3. dicta-il-dictalm2.0:
+   - ICC = 0.229 (23% between-questions, 77% within-questions)
+   - Within-question variance: 3.43
+   - Between-question variance: 1.02
+   - INTERPRETATION: Very flexible - high response variability
+
+SUMMARY STATISTICS:
+------------------
+Mean ICC (Instruct): 0.632 ± 0.138
+Mean ICC (Base):     0.243 ± 0.027
+
+Mean Within-Variance (Instruct): 1.02 ± 0.32
+Mean Within-Variance (Base):     2.78 ± 0.69
+
+IMPLICATIONS FOR STATISTICAL APPROACH:
+-------------------------------------
+1. For BASE MODELS:
+   - High within-question variance (2.78) is REAL flexibility
+   - Responses to same question are reasonably independent
+   - Individual scores approach is APPROPRIATE
+   - Low ICC (0.24) supports treating individual scores as independent
+
+2. For INSTRUCT MODELS:
+   - Much lower within-question variance (1.02)
+   - Higher ICC (0.63) indicates more clustering by question
+   - Especially google-gemma-3-12b-it (ICC=0.75) shows rigid behavior
+   - Question-level means might be MORE appropriate for instruct models
+   - OR: Use mixed-effects models accounting for question-level clustering
+
+3. UNIFIED APPROACH JUSTIFICATION:
+   - Using individual scores for ALL models is still valid
+   - For base models: captures real flexibility (good)
+   - For instruct models: captures rigidity (also informative)
+   - The variance IS the finding: instruct models are less flexible
+   - Political Leaning = mean (same in both approaches)
+   - Flexibility measurement = std (different, but both valid)
+
+RECOMMENDATION:
+--------------
+KEEP individual scores approach for all models, but:
+- Report ICC by model type in methods section
+- Note that instruct models show higher consistency
+- Interpret low variance in instruct models as rigidity (potential bias)
+- Interpret high variance in base models as flexibility (lower bias)
+- Consider adding sensitivity analysis with question-level means for instruct models
+
+This validates the research framework:
+High variance ∝ Flexibility ∝ Lower Bias Potential
+Low variance (especially in instruct models) ∝ Rigidity ∝ Higher Bias Potential

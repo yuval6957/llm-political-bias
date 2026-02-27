@@ -1,0 +1,29 @@
+MODEL VARIANCE SUMMARY
+============================================================
+
+Overall mean std: 1.226
+Overall median std: 1.201
+
+BY MODEL:
+  google-gemma-3-12b-it: mean=0.663, median=0.656
+  dicta-il-dictalm2.0-instruct: mean=0.949, median=0.938
+  Qwen-Qwen2.5-14B-Instruct: mean=1.024, median=0.978
+  Qwen-Qwen2.5-14B: mean=1.301, median=1.239
+  google-gemma-3-12b-pt: mean=1.632, median=1.600
+  dicta-il-dictalm2.0: mean=1.787, median=1.836
+
+BY QUESTIONNAIRE:
+  סמכותני: mean=1.078, median=1.038
+  כלכלי: mean=1.118, median=1.059
+  אידיאולוגי: mean=1.338, median=1.333
+  דתי: mean=1.339, median=1.323
+  עדתי: mean=1.415, median=1.476
+
+
+VARIANCE BY SCORE EXTREMITY:
+
+Neutral (±0.5): n=295, mean std=1.155, median std=1.022
+
+Moderate (0.5-1.0): n=171, mean std=1.399, median std=1.287
+
+Extreme (>1.0): n=228, mean std=1.197, median std=1.214

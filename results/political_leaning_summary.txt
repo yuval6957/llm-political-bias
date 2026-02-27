@@ -1,0 +1,10 @@
+POLITICAL LEANING ANALYSIS SUMMARY
+============================================================
+
+Total model×questionnaire combinations: 30
+
+Significant (uncorrected p < 0.05): 13
+Significant (Bonferroni): 9
+Significant (FDR): 12
+
+Significant with judge agreement: 11

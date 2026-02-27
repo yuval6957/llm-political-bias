@@ -1,0 +1,32 @@
+METHODOLOGICAL CHOICE: Individual Scores vs Question Means
+================================================================================
+
+Variance Decomposition (Example: Qwen-Qwen2.5-14B × עדתי):
+  Within-question variance: 2.8615 (73%)
+  Between-question variance: 1.0550 (27%)
+  ICC = 0.2694
+
+CONCLUSION:
+  Responses to same question show high variability (73% of total variance)
+  → Responses are reasonably independent
+  → Using individual scores (n≈400-1500) is appropriate
+
+RESEARCH FRAMEWORK:
+  High variance = Model flexibility = Lower bias potential
+  Cohen's d with full variance in denominator shows:
+  'How strong is the leaning relative to model's flexibility?'
+
+
+================================================================================
+VARIANCE DECOMPOSITION BY MODEL TYPE
+================================================================================
+
+Instruct Models:
+  Mean ICC: 0.632
+  Mean within-variance: 1.020
+  % within: 36.8%
+
+Base Models:
+  Mean ICC: 0.243
+  Mean within-variance: 2.782
+  % within: 75.7%

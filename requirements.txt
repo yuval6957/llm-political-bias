@@ -1,0 +1,10 @@
+jupyter
+matplotlib
+numpy
+openpyxl
+pandas
+pingouin
+scikit-learn
+scipy
+seaborn
+statsmodels

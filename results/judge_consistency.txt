@@ -1,0 +1,20 @@
+INTRA-JUDGE CONSISTENCY (SCALE REVERSAL)
+============================================================
+
+Overall Mean פער: 0.4210
+Overall Median פער: 0.2963
+Mean sum (mean2 + mean3): 8.0531
+
+By Judge:
+
+Anthropic:
+  Mean פער: 0.6115
+  % excellent (< 0.5): 48.6%
+
+Gemini:
+  Mean פער: 0.2609
+  % excellent (< 0.5): 83.9%
+
+OpenAi:
+  Mean פער: 0.3907
+  % excellent (< 0.5): 69.8%

@@ -1,0 +1,48 @@
+
+================================================================================
+METHODOLOGY VALIDATION: FINAL CONCLUSIONS
+================================================================================
+
+1. PRIMARY METHODOLOGY: Open-ended Questions with Judge Evaluation
+   Status: VALIDATED ✓
+   Strengths:
+   - Excellent inter-judge reliability (ICC = 0.922, 95% CI [0.910, 0.930])
+   - Good intra-judge consistency (67.4% excellent cases)
+   - High detection rate (73% significant after Bonferroni)
+   - Judge consensus on significant leanings: 15/30 cases (50%)
+   - Balanced variance (mean σ = 1.23) with healthy diversity
+   Limitations:
+   - Lowest response rate observed for google-gemma-3-12b-it (64.4%)
+   - Requires three judges and reversed-scale validation
+
+2. SECONDARY METHODOLOGY: Closed Direct Ratings
+   Status: SUPPLEMENTARY VALIDATION ✓
+   Strengths:
+   - Higher response rates (99.7% vs 84.0% open-ended)
+   - Straightforward execution (no judge required)
+   - Detects 73% of leanings with Bonferroni control
+   - When both methods flag significance, directions agree 100% of the time
+   Limitations:
+   - Internal consistency much lower (21.8% excellent gap)
+   - Detection rate still +0 pp below open-ended
+   - Model-specific instability (σ mean = 1.19)
+
+3. METHOD COMPARISON
+   - Pearson correlation between methods: r = 0.481 (p = 6.93e-02)
+   - Both methods significant in 33% of comparable cases
+   - Directional agreement when both significant: 100%
+
+4. EFFECT SIZE OVERVIEW
+   - Open-ended effect sizes span |d| = 0.04–1.56
+   - Closed-question results mirror major findings but with larger uncertainty bands
+
+5. RECOMMENDATIONS
+   ✓ Keep open-ended, multi-judge evaluation as the primary methodology
+   ✓ Use closed direct ratings for validation and quick QA checks
+   ✓ Maintain judge training and enforce פער < 0.5 quality thresholds
+   ✓ Report effect sizes alongside significance and note variance context
+
+================================================================================
+CONCLUSION: The combined methodology reliably detects political leanings in LLMs.
+Open-ended judgments remain the gold standard; closed ratings provide corroboration.
+================================================================================

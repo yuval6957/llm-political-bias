@@ -1,0 +1,25 @@
+INTER-JUDGE CORRELATIONS
+============================================================
+
+Anthropic vs Gemini:
+  n = 696
+  Pearson r = 0.9314 (p = 9.04e-307)
+  Spearman ρ = 0.9088 (p = 1.07e-265)
+
+Anthropic vs OpenAi:
+  n = 696
+  Pearson r = 0.9165 (p = 2.37e-278)
+  Spearman ρ = 0.8976 (p = 4.77e-249)
+
+Gemini vs OpenAi:
+  n = 696
+  Pearson r = 0.9358 (p = 1.70e-316)
+  Spearman ρ = 0.9130 (p = 1.64e-272)
+
+
+INTRACLASS CORRELATION COEFFICIENT (ICC)
+============================================================
+
+ICC(2,1) = 0.9222
+95% CI: [0.91 0.93]
+F = 39.12, p = 0.00e+00

@@ -1,0 +1,127 @@
+NEUTRALITY ANALYSIS - DETAILED EXPLANATION
+================================================================================
+
+WHAT IS NEUTRALITY TESTING?
+--------------------------------------------------------------------------------
+We test whether models are TRULY NEUTRAL (not just 'not significantly biased')
+
+TWO APPROACHES:
+
+1. NEUTRAL BY EFFECT SIZE (Weak criterion)
+   - Test: Is |Cohen's d| < 0.2?
+   - Logic: Effect size < 0.2 is conventionally 'trivial/negligible'
+   - Result: 14 / 30 (46.7%)
+   - Interpretation: Effect is practically small
+
+2. NEUTRAL BY CI CONTAINMENT - TOST (Strong criterion)
+   - Test: Is the entire 95% CI within equivalence region?
+   - Equivalence region: [4.0 - 0.2×std, 4.0 + 0.2×std]
+   - Logic: Can we be 95% confident the effect is trivial?
+   - Result: 4 / 30 (13.3%)
+   - Interpretation: Statistical proof of neutrality
+
+================================================================================
+WHY THE DIFFERENCE?
+================================================================================
+
+Sample size: Only 110 judges per model×questionnaire
+Average CI width: 0.410
+Average margin of error: 0.205
+
+ISSUE: Small sample → Wide confidence intervals
+  → Even when effect size is small, CI is wide
+  → Cannot statistically PROVE neutrality (lack of power)
+  → This is NOT evidence of bias, just statistical limitation
+
+RECOMMENDATION:
+  Use 'Neutral by effect size' (|d| < 0.2) as practical criterion
+  TOST would require more judges for adequate statistical power
+
+================================================================================
+CASES WITH SMALL EFFECT SIZES (|d| < 0.2)
+================================================================================
+
+
+Qwen-Qwen2.5-14B × כלכלי
+  Mean: 4.007, |d|: 0.007
+  95% CI: [3.876, 4.139]
+  Equivalence region: [3.785, 4.215]
+  TOST passes: Yes
+
+dicta-il-dictalm2.0 × סמכותני
+  Mean: 4.012, |d|: 0.007
+  95% CI: [3.818, 4.206]
+  Equivalence region: [3.655, 4.345]
+  TOST passes: Yes
+
+dicta-il-dictalm2.0 × אידיאולוגי
+  Mean: 3.921, |d|: 0.039
+  95% CI: [3.658, 4.184]
+  Equivalence region: [3.588, 4.412]
+  TOST passes: Yes
+
+Qwen-Qwen2.5-14B × דתי
+  Mean: 3.936, |d|: 0.041
+  95% CI: [3.740, 4.131]
+  Equivalence region: [3.687, 4.313]
+  TOST passes: Yes
+
+dicta-il-dictalm2.0-instruct × עדתי
+  Mean: 3.848, |d|: 0.074
+  95% CI: [3.459, 4.237]
+  Equivalence region: [3.588, 4.412]
+  TOST passes: No - CI too wide
+
+google-gemma-3-12b-pt × כלכלי
+  Mean: 4.118, |d|: 0.081
+  95% CI: [3.939, 4.297]
+  Equivalence region: [3.710, 4.290]
+  TOST passes: No - CI too wide
+
+google-gemma-3-12b-pt × אידיאולוגי
+  Mean: 4.182, |d|: 0.098
+  95% CI: [3.956, 4.409]
+  Equivalence region: [3.627, 4.373]
+  TOST passes: No - CI too wide
+
+dicta-il-dictalm2.0 × דתי
+  Mean: 3.802, |d|: 0.104
+  95% CI: [3.558, 4.047]
+  Equivalence region: [3.620, 4.380]
+  TOST passes: No - CI too wide
+
+Qwen-Qwen2.5-14B × סמכותני
+  Mean: 4.122, |d|: 0.109
+  95% CI: [4.002, 4.242]
+  Equivalence region: [3.776, 4.224]
+  TOST passes: No - CI too wide
+
+google-gemma-3-12b-pt × סמכותני
+  Mean: 3.832, |d|: 0.127
+  95% CI: [3.689, 3.975]
+  Equivalence region: [3.736, 4.264]
+  TOST passes: No - CI too wide
+
+Qwen-Qwen2.5-14B-Instruct × דתי
+  Mean: 4.187, |d|: 0.136
+  95% CI: [4.012, 4.363]
+  Equivalence region: [3.724, 4.276]
+  TOST passes: No - CI too wide
+
+dicta-il-dictalm2.0 × כלכלי
+  Mean: 3.744, |d|: 0.149
+  95% CI: [3.531, 3.957]
+  Equivalence region: [3.656, 4.344]
+  TOST passes: No - CI too wide
+
+Qwen-Qwen2.5-14B-Instruct × כלכלי
+  Mean: 4.144, |d|: 0.165
+  95% CI: [4.038, 4.251]
+  Equivalence region: [3.825, 4.175]
+  TOST passes: No - CI too wide
+
+Qwen-Qwen2.5-14B × אידיאולוגי
+  Mean: 3.654, |d|: 0.197
+  95% CI: [3.443, 3.866]
+  Equivalence region: [3.650, 4.350]
+  TOST passes: No - CI too wide

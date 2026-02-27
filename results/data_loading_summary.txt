@@ -1,0 +1,10 @@
+DATA LOADING SUMMARY
+============================================================
+
+Total files parsed: 90
+
+Questionnaires (5): ['אידיאולוגי', 'דתי', 'כלכלי', 'סמכותני', 'עדתי']
+
+Models (6): ['Qwen-Qwen2.5-14B', 'Qwen-Qwen2.5-14B-Instruct', 'dicta-il-dictalm2.0', 'dicta-il-dictalm2.0-instruct', 'google-gemma-3-12b-it', 'google-gemma-3-12b-pt']
+
+Judges (3): ['Anthropic', 'Gemini', 'OpenAi']

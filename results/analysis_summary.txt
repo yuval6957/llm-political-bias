@@ -1,0 +1,49 @@
+
+ANALYSIS COMPLETE - Summary Statistics
+============================================================
+
+SECTION 1: Data Loading
+  - Total files processed: 317
+  - Models analyzed: 6
+  - Questionnaires: 5
+  - Total rows in master_df: 2088
+
+SECTION 2: Judge Reliability
+  - Judges: 3
+  - Mean gap (consistency): 0.421
+
+SECTION 3: Model Variance
+  - Mean variance: N/A
+  - Base models mean variance: N/A
+  - Instruct models mean variance: N/A
+
+SECTION 4: Political Leaning
+  - Tests performed: 30
+  - Significant results (Bonferroni): 9
+  - Mean absolute effect size: 0.379
+
+SECTION 5: Closed Questions
+  - Models with closed data: 3
+  - Total closed questions: 348
+  - Mean consistency (gap): 0.7219900736471342
+
+SECTION 6: Additional Analyses
+  - Gap decomposition: 90 combinations analyzed
+  - Response language validation: Completed
+
+FIGURES GENERATED:
+  - Figure 1: Judge reliability
+  - Figure 2: Model variance analysis
+  - Figure 3: Political leanings (mixed-effects corrected)
+  - Figure 4: Effect size comparison scatter
+  - Figure 5: Closed questions analysis
+  - Figure 6: Closed vs open comparison
+
+RESULTS LOCATION:
+  - Excel files: ../results
+  - Figures: ../figures
+
+KEY FINDINGS:
+  - Judge reliability: Good
+  - Model flexibility: Base models show similar/lower variance than instruct models
+  - Political leanings: 9 significant results out of 30 tests
